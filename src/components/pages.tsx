@@ -1,4 +1,9 @@
-import { marketplaceUrl, releaseUrl, releaseDownloads, checksumsUrl } from "@/lib/release";
+import {
+  marketplaceUrl,
+  releaseUrl,
+  releaseDownloads,
+  checksumsUrl,
+} from "@/lib/release";
 import Link from "next/link";
 import {
   ArrowDown,
@@ -8,7 +13,10 @@ import {
   Check,
   CheckCheck,
   Download,
-  Languages,Send,Trophy,Database,
+  Languages,
+  Send,
+  Trophy,
+  Database,
   FolderOpen,
   Layers3,
   Monitor,
@@ -23,47 +31,55 @@ import { buttonClass } from "./ui/button";
 
 export function Home({ locale }: { locale: Locale }) {
   const m = getMessages(locale);
-  const icons = [FolderOpen, Braces, CheckCheck, Zap,Languages,Send,Trophy,Database];
+  const icons = [
+    FolderOpen,
+    Braces,
+    CheckCheck,
+    Zap,
+    Languages,
+    Send,
+    Trophy,
+    Database,
+  ];
   return (
     <>
-      <section className="hero shell">
-        <div className="hero-copy">
-          <div className="eyebrow">
-            <span className="tiny-dot" />
-            {m.hero.badge}
+      <section className="hero-stage">
+        <div className="hero shell">
+          <div className="hero-copy">
+            <div className="eyebrow">
+              <span className="tiny-dot" />
+              {m.hero.badge}
+            </div>
+            <h1>
+              {m.hero.line1}
+              <br />
+              <span>{m.hero.line2}</span>
+            </h1>
+            <p>{m.hero.description}</p>
+            <div className="hero-actions">
+              <Link className={buttonClass()} href={`/${locale}/download`}>
+                {m.hero.primary}
+                <ArrowUpRight size={17} />
+              </Link>
+              <a className="text-link" href="#workflow">
+                {m.hero.secondary}
+                <ArrowDown size={16} />
+              </a>
+            </div>
+            <div className="hero-note">
+              <span className="preview-dot" />
+              {m.hero.note}
+            </div>
           </div>
-          <h1>
-            {m.hero.line1}
-            <br />
-            <span>{m.hero.line2}</span>
-          </h1>
-          <p>{m.hero.description}</p>
-          <div className="hero-actions">
-            <Link className={buttonClass()} href={`/${locale}/download`}>
-              {m.hero.primary}
-              <ArrowUpRight size={17} />
-            </Link>
-            <a className="text-link" href="#workflow">
-              {m.hero.secondary}
-              <ArrowDown size={16} />
-            </a>
+          <div className="product-heading">
+            <span>Codeforces Workbench</span>
+            <span>C++ / Python / Java / Kotlin</span>
           </div>
-          <div className="hero-note">
-            <span className="preview-dot" />
-            {m.hero.note}
+          <EditorPreview />
+          <div className="hero-scroll">
+            <span>{m.hero.scroll}</span>
+            <ArrowDown size={14} />
           </div>
-        </div>
-        <div className="hero-side-note" aria-hidden="true">
-          <span>READ.</span>
-          <span>CODE.</span>
-          <span>TEST.</span>
-          <strong>AC.</strong>
-          <div className="orbit-mark">↗</div>
-        </div>
-        <EditorPreview />
-        <div className="hero-scroll">
-          <span>{m.hero.scroll}</span>
-          <ArrowDown size={14} />
         </div>
       </section>
       <div className="capability-strip">
@@ -114,15 +130,6 @@ export function Home({ locale }: { locale: Locale }) {
               {m.workflow.cta}
               <ArrowUpRight size={16} />
             </Link>
-            <div className="workflow-art" aria-hidden="true">
-              <span>01</span>
-              <div />
-              <span>02</span>
-              <div />
-              <span className="green-circle">
-                <Check size={20} />
-              </span>
-            </div>
           </div>
           <div className="steps">
             {m.workflow.steps.map((step, i) => (
@@ -188,9 +195,6 @@ export function Home({ locale }: { locale: Locale }) {
             {m.cta.button}
             <ArrowUpRight size={17} />
           </Link>
-          <div className="cta-glyph" aria-hidden="true">
-            ↗
-          </div>
         </div>
       </section>
     </>
@@ -235,7 +239,11 @@ export function DownloadPage({ locale }: { locale: Locale }) {
             {t.marketplace}
             <ArrowUpRight size={16} />
           </a>
-          <p><a href={releaseUrl}>{t.release}</a> · <a href={checksumsUrl}>{t.checksums}</a> · <a href={extensionRepo}>{t.source}</a></p>
+          <p>
+            <a href={releaseUrl}>{t.release}</a> ·{" "}
+            <a href={checksumsUrl}>{t.checksums}</a> ·{" "}
+            <a href={extensionRepo}>{t.source}</a>
+          </p>
           <p className="fine-print">{t.sourceNote}</p>
           <hr />
           <h3>{t.requirements}</h3>
@@ -312,7 +320,7 @@ export function ChangelogPage({ locale }: { locale: Locale }) {
       <article className="release-card">
         <aside>
           <span className="release-version">v{t.version}</span>
-          <time dateTime="2026-10-24">{t.date}</time>
+          <time dateTime="2026-10-25">{t.date}</time>
         </aside>
         <div>
           <ul>
