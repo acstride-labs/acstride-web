@@ -126,7 +126,7 @@
       },
       {
         "q": "Do I need to install a compiler or runtime?",
-        "a": "Install the compiler or runtime required by your chosen language. Codeforces tools are already bundled in the platform-specific VSIX, so there is no separate CF Tool or downloader to install."
+        "a": "Install the compiler or runtime for your language. Codeforces tools are bundled with the VS Code extension; no additional client is needed."
       },
       {
         "q": "Can it submit directly to Codeforces?",
@@ -160,7 +160,7 @@
     "intro": "Add it to VS Code. Start your next problem.",
     "status": "0.1.0 · ALPHA",
     "requirementsBody": "Requires desktop VS Code and the compiler or runtime for your language.",
-    "platforms": "Download a VSIX",
+    "platforms": "Download the VS Code extension",
     "platformNote": "Linux requires glibc (Ubuntu 22.04+). ARM and Alpine are not supported.",
     "platformNames": [
       "Windows · x64",
@@ -171,7 +171,7 @@
     "marketplace": "Install from Marketplace",
     "release": "Release notes",
     "checksums": "SHA256 checksums",
-    "installHint": "To install a VSIX, choose “Extensions: Install from VSIX…” in VS Code."
+    "installHint": "After downloading, drag the extension file into the Extensions panel in VS Code to install it."
   },
   "changelog": {
     "eyebrow": "A BETTER FIT, UPDATE BY UPDATE",

@@ -126,7 +126,7 @@
       },
       {
         "q": "需要额外安装编译器或运行环境吗？",
-        "a": "只需为你使用的编程语言准备相应的编译器或运行环境。平台专用 VSIX 已内置 Codeforces 工具，无需单独下载 CF Tool 或题目下载器。"
+        "a": "只需准备所用语言的编译器或运行环境。Codeforces 工具已内置于 VS Code 插件，无需额外安装。"
       },
       {
         "q": "能直接提交到 Codeforces 吗？",
@@ -160,7 +160,7 @@
     "intro": "安装到 VS Code，开始下一道题。",
     "status": "0.1.0 · ALPHA",
     "requirementsBody": "需要桌面版 VS Code 及所用语言的编译器或运行环境。",
-    "platforms": "下载 VSIX 安装包",
+    "platforms": "下载 VS Code 插件",
     "platformNote": "Linux 需要 glibc（Ubuntu 22.04+），暂不支持 ARM 或 Alpine。",
     "platformNames": [
       "Windows · x64",
@@ -171,7 +171,7 @@
     "marketplace": "从扩展商店安装",
     "release": "版本说明",
     "checksums": "SHA256 校验文件",
-    "installHint": "下载 VSIX 后，在 VS Code 中选择“扩展：从 VSIX 安装…”。"
+    "installHint": "下载后，将插件文件拖入 VS Code 的扩展面板即可安装。"
   },
   "changelog": {
     "eyebrow": "每次更新，顺手一点",

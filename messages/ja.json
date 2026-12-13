@@ -126,7 +126,7 @@
       },
       {
         "q": "コンパイラや実行環境のインストールは必要ですか？",
-        "a": "解答に使う言語に応じて、コンパイラや実行環境をご用意ください。Codeforces ツールはプラットフォーム別 VSIX に同梱されているため、CF Tool やダウンローダーの別途インストールは不要です。"
+        "a": "使用する言語のコンパイラーや実行環境をご用意ください。Codeforces ツールは VS Code 拡張機能に同梱されています。"
       },
       {
         "q": "Codeforces に直接提出できますか？",
@@ -160,7 +160,7 @@
     "intro": "VS Code に追加して、次の一問へ。",
     "status": "0.1.0 · ALPHA",
     "requirementsBody": "デスクトップ版 VS Code と、使用する言語のコンパイラーまたは実行環境が必要です。",
-    "platforms": "VSIX をダウンロード",
+    "platforms": "VS Code 拡張機能をダウンロード",
     "platformNote": "Linux は glibc（Ubuntu 22.04+）が必要です。ARM と Alpine は未対応です。",
     "platformNames": [
       "Windows · x64",
@@ -171,7 +171,7 @@
     "marketplace": "Marketplace からインストール",
     "release": "リリースノート",
     "checksums": "SHA256 チェックサム",
-    "installHint": "VSIX は VS Code の「拡張機能: VSIX からのインストール…」で選択します。"
+    "installHint": "ダウンロードしたファイルを VS Code の拡張機能パネルにドラッグしてインストールします。"
   },
   "changelog": {
     "eyebrow": "少しずつ、使いやすく",
