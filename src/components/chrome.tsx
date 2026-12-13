@@ -48,6 +48,10 @@ export function Header({ locale }: { locale: Locale }) {
             <Link onClick={() => setOpen(false)} href={`/${locale}#workflow`}>
               {t("workflow")}
             </Link>
+            <Link onClick={() => setOpen(false)} href={`/${locale}/download`}
+              aria-current={suffix === "download" ? "page" : undefined}>
+              {t("downloads")}
+            </Link>
             <a href={organization}>
               GitHub <ArrowUpRight size={13} />
             </a>

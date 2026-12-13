@@ -9,7 +9,8 @@
     "download": "Get started",
     "language": "Language",
     "menu": "Open navigation",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "downloads": "Download"
   },
   "hero": {
     "badge": "Codeforces Workbench · by AC-Stride",
@@ -155,32 +156,22 @@
     "copyright": "© 2026 AC-Stride"
   },
   "download": {
-    "eyebrow": "MAKE ROOM FOR THE NEXT ROUND",
-    "title": "Your contest workbench,\ninside VS Code.",
-    "intro": "Codeforces Workbench 0.1.0 Alpha was released on October 25, 2026 (UTC+8). Install from the Marketplace or download the VSIX for your platform. No local build is needed.",
+    "title": "Get Codeforces Workbench",
+    "intro": "Add it to VS Code. Start your next problem.",
     "status": "0.1.0 · ALPHA",
-    "source": "Open source repository",
-    "sourceNote": "Source is visible; no open-source license has been selected for the extension.",
-    "requirements": "Before you start",
-    "requirementsBody": "Desktop VS Code, a trusted local folder, and the compiler or runtime for your chosen language. Codeforces tools work out of the box.",
+    "requirementsBody": "Requires desktop VS Code and the compiler or runtime for your language.",
     "platforms": "Download a VSIX",
-    "platformNote": "Choose your operating system and CPU. Linux requires glibc (Ubuntu 22.04+ baseline); ARM Linux, Windows ARM and Alpine/musl are not supported.",
+    "platformNote": "Linux requires glibc (Ubuntu 22.04+). ARM and Alpine are not supported.",
     "platformNames": [
       "Windows · x64",
       "Linux · x64 (glibc)",
       "macOS · Intel (x64)",
       "macOS · Apple Silicon (arm64)"
     ],
-    "install": "Install a VSIX package",
-    "steps": [
-      "Download the matching 0.1.0 Alpha VSIX below, or install Codeforces Workbench by AC-Stride from the Marketplace. Choose the pre-release version if offered.",
-      "In VS Code, open Extensions: Install from VSIX… and choose the matching package.",
-      "Open a trusted folder, check your tools, set a default language and import a contest or problem. Configure optional Codeforces login and AI features in Settings."
-    ],
-    "warning": "Local programs run on your computer, not in a security sandbox. Use only code you trust.",
     "marketplace": "Install from Marketplace",
     "release": "Release notes",
-    "checksums": "SHA256 checksums"
+    "checksums": "SHA256 checksums",
+    "installHint": "To install a VSIX, choose “Extensions: Install from VSIX…” in VS Code."
   },
   "changelog": {
     "eyebrow": "A BETTER FIT, UPDATE BY UPDATE",

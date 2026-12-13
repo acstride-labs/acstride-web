@@ -9,7 +9,8 @@
     "download": "开始使用",
     "language": "选择语言",
     "menu": "打开导航",
-    "skip": "跳到正文"
+    "skip": "跳到正文",
+    "downloads": "下载"
   },
   "hero": {
     "badge": "Codeforces Workbench · AC-Stride 出品",
@@ -155,32 +156,22 @@
     "copyright": "© 2026 AC-Stride"
   },
   "download": {
-    "eyebrow": "先装好，再开题",
-    "title": "把竞赛工作台，\n放进你的 VS Code。",
-    "intro": "Codeforces Workbench 0.1.0 Alpha 已于北京时间 2026 年 10 月 25 日发布。可从扩展商店安装，也可直接下载对应平台的 VSIX，无需自行构建。",
+    "title": "下载 Codeforces Workbench",
+    "intro": "安装到 VS Code，开始下一道题。",
     "status": "0.1.0 · ALPHA",
-    "source": "前往源码仓库",
-    "sourceNote": "源码公开不等于开放授权，插件尚未确定开源协议。",
-    "requirements": "开始前准备好",
-    "requirementsBody": "桌面版 VS Code、一个可信的本地目录，以及所用编程语言对应的编译器或运行环境。Codeforces 工具已随插件打包，开箱即用。",
+    "requirementsBody": "需要桌面版 VS Code 及所用语言的编译器或运行环境。",
     "platforms": "下载 VSIX 安装包",
-    "platformNote": "请选择与系统及 CPU 对应的安装包。Linux 需要 glibc（基于 Ubuntu 22.04+）；暂不支持 Linux ARM、Windows ARM 和 Alpine/musl。",
+    "platformNote": "Linux 需要 glibc（Ubuntu 22.04+），暂不支持 ARM 或 Alpine。",
     "platformNames": [
       "Windows · x64",
       "Linux · x64 (glibc)",
       "macOS · Intel (x64)",
       "macOS · Apple Silicon (arm64)"
     ],
-    "install": "安装 VSIX 扩展包",
-    "steps": [
-      "下载下方对应平台的 0.1.0 Alpha VSIX，或在扩展商店安装 AC-Stride 发布的 Codeforces Workbench。如有预发行版选项，请选择预发行版。",
-      "在 VS Code 中运行“扩展：从 VSIX 安装…”，选择安装包。",
-      "打开可信目录，检测编程环境、设置默认语言，然后导入比赛或题目；可在设置中配置 Codeforces 登录和 AI 功能。"
-    ],
-    "warning": "本地测试会在你的电脑上执行程序，并非安全沙箱。请只运行可信代码。",
     "marketplace": "从扩展商店安装",
     "release": "版本说明",
-    "checksums": "SHA256 校验文件"
+    "checksums": "SHA256 校验文件",
+    "installHint": "下载 VSIX 后，在 VS Code 中选择“扩展：从 VSIX 安装…”。"
   },
   "changelog": {
     "eyebrow": "每次更新，顺手一点",

@@ -9,7 +9,8 @@
     "download": "Начать",
     "language": "Язык",
     "menu": "Открыть меню",
-    "skip": "К содержимому"
+    "skip": "К содержимому",
+    "downloads": "Скачать"
   },
   "hero": {
     "badge": "Codeforces Workbench · от AC-Stride",
@@ -155,32 +156,22 @@
     "copyright": "© 2026 AC-Stride"
   },
   "download": {
-    "eyebrow": "ПОДГОТОВЬТЕСЬ К РАУНДУ",
-    "title": "Инструменты для контеста\nв вашем VS Code.",
-    "intro": "Codeforces Workbench 0.1.0 Alpha выпущен 25 октября 2026 года (UTC+8). Установите расширение из Marketplace или скачайте VSIX для своей платформы. Собирать его самостоятельно не нужно.",
+    "title": "Скачать Codeforces Workbench",
+    "intro": "Добавьте в VS Code — и приступайте к следующей задаче.",
     "status": "0.1.0 · ALPHA",
-    "source": "Открыть репозиторий",
-    "sourceNote": "Доступный исходный код не означает свободную лицензию. Лицензия расширения ещё не выбрана.",
-    "requirements": "Что понадобится",
-    "requirementsBody": "Настольный VS Code, доверенная локальная папка и компилятор или среда выполнения для выбранного языка. Инструменты Codeforces уже входят в расширение.",
+    "requirementsBody": "Нужны настольный VS Code и компилятор или среда выполнения вашего языка.",
     "platforms": "Скачать VSIX",
-    "platformNote": "Выберите свою ОС и архитектуру CPU. Для Linux требуется glibc (базовая система — Ubuntu 22.04+). Linux ARM, Windows ARM и Alpine/musl пока не поддерживаются.",
+    "platformNote": "Linux: glibc (Ubuntu 22.04+). ARM и Alpine не поддерживаются.",
     "platformNames": [
       "Windows · x64",
       "Linux · x64 (glibc)",
       "macOS · Intel (x64)",
       "macOS · Apple Silicon (arm64)"
     ],
-    "install": "Установка пакета VSIX",
-    "steps": [
-      "Скачайте подходящий VSIX версии 0.1.0 Alpha ниже или установите Codeforces Workbench от AC-Stride из Marketplace. Если доступен выбор, выберите предварительную версию.",
-      "В VS Code выполните Extensions: Install from VSIX… и выберите пакет своей платформы.",
-      "Откройте доверенную папку, проверьте инструменты, задайте язык по умолчанию и импортируйте соревнование или задачу. Вход в Codeforces и ИИ настраиваются отдельно."
-    ],
-    "warning": "Программы запускаются на вашем компьютере, не в песочнице. Выполняйте только доверенный код.",
     "marketplace": "Установить из Marketplace",
     "release": "Примечания к выпуску",
-    "checksums": "Контрольные суммы SHA256"
+    "checksums": "Контрольные суммы SHA256",
+    "installHint": "Для установки VSIX выберите в VS Code «Extensions: Install from VSIX…»."
   },
   "changelog": {
     "eyebrow": "ШАГ ЗА ШАГОМ УДОБНЕЕ",

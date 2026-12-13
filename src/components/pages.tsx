@@ -153,54 +153,32 @@ function PageHero({
 export function DownloadPage({ locale }: { locale: Locale }) {
   const t = getMessages(locale).download;
   return (
-    <div className="shell inner-page">
-      <PageHero {...t} />
-      <div className="download-layout">
-        <section className="install-card">
-          <div className="status-badge">{t.status}</div>
-          <div className="download-icon">
-            <Download size={33} />
-          </div>
-          <h2>
-            Codeforces Workbench <span>for VS Code</span>
-          </h2>
-          <a className={buttonClass()} href={marketplaceUrl}>
-            {t.marketplace}
-            <ArrowUpRight size={16} />
-          </a>
-          <p>
-            <a href={releaseUrl}>{t.release}</a> ·{" "}
-            <a href={checksumsUrl}>{t.checksums}</a> ·{" "}
-            <a href={extensionRepo}>{t.source}</a>
-          </p>
-          <p className="fine-print">{t.sourceNote}</p>
-          <hr />
-          <h3>{t.requirements}</h3>
-          <p>{t.requirementsBody}</p>
-        </section>
-        <section className="installation">
-          <h2>{t.install}</h2>
-          <ol>
-            {t.steps.map((step) => (
-              <li key={step}>{step}</li>
-            ))}
-          </ol>
-          <div className="platforms">
-            <h3>{t.platforms}</h3>
-            {t.platformNames.map((name, index) => (
-              <div key={name}>
-                <Monitor size={17} />
-                <a href={releaseDownloads[index]}>{name} · VSIX</a>
-              </div>
-            ))}
-            <p className="fine-print">{t.platformNote}</p>
-          </div>
-        </section>
-      </div>
-      <aside className="notice">
-        <ShieldCheck size={19} />
-        {t.warning}
-      </aside>
+    <div className="shell inner-page download-page">
+      <header className="download-heading">
+        <span className="download-version">{t.status}</span>
+        <h1>{t.title}</h1>
+        <p>{t.intro}</p>
+        <a className={buttonClass()} href={marketplaceUrl}>
+          {t.marketplace}<ArrowUpRight size={16} />
+        </a>
+      </header>
+      <section className="download-packages" aria-labelledby="packages-title">
+        <h2 id="packages-title">{t.platforms}</h2>
+        <div className="package-grid">
+          {t.platformNames.map((name, index) => (
+            <a key={name} href={releaseDownloads[index]} className="package-link">
+              <Monitor size={21} /><span>{name}</span><Download size={17} />
+            </a>
+          ))}
+        </div>
+        <p className="download-help">{t.installHint}</p>
+        <p className="fine-print">{t.platformNote}</p>
+        <div className="download-resources">
+          <a href={releaseUrl}>{t.release}</a>
+          <a href={checksumsUrl}>{t.checksums}</a>
+        </div>
+      </section>
+      <p className="download-requirements">{t.requirementsBody}</p>
     </div>
   );
 }
