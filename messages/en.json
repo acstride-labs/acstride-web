@@ -17,9 +17,9 @@
     "line1": "Stay in the zone.",
     "line2": "Solve the next one.",
     "description": "Bring the round into VS Code. Keep statements, solutions, and test cases together, with the tools you already know.",
-    "primary": "Get Codeforces Workbench",
-    "secondary": "See the workflow",
-    "note": "Multiple languages · Desktop VS Code · Preview",
+    "primary": "Get the extension",
+    "secondary": "How it works",
+    "note": "Free · Multilingual · 0.1.0 Alpha",
     "scroll": "FROM THE FIRST READ TO THE LAST CHECK"
   },
   "demo": {
@@ -51,28 +51,28 @@
   },
   "features": {
     "eyebrow": "THE ROUND, WITHIN REACH",
-    "title": "Keep your head in the problem.",
+    "title": "Your next solution starts here",
     "description": "A place for the statement, your working solution, and the cases that help you get it right.",
     "items": [
       {
-        "title": "One round. Room for every problem.",
-        "body": "Move between statements in one contest tab. Separate folders keep your work organized, whether you start with A or skip straight to C."
+        "title": "Import. Start coding.",
+        "body": "Contests and problems, with statements and samples ready."
       },
       {
         "title": "Start with your own setup.",
         "body": "Choose your language and starter template. Each language keeps its own source file, with your usual completion, extensions, and shortcuts."
       },
       {
-        "title": "Find the mismatch.",
-        "body": "Run samples and add your own cases. Inspect stdout, stderr, and the first differing token instead of guessing where the output went wrong."
+        "title": "Test. See the difference.",
+        "body": "Run samples and your own cases. Spot mismatches quickly."
       },
       {
         "title": "Add the round before the countdown.",
         "body": "Leave VS Code running and released statements and samples download automatically, with retries if a download fails."
       },
       {
-        "title": "Read it another way.",
-        "body": "Connect your AI provider and translate into one of nine languages. Translate as needed or after import, and switch back to the original statement anytime."
+        "title": "Read in your language.",
+        "body": "Bring your AI provider. Switch back to the original anytime."
       },
       {
         "title": "Check it. Confirm it. Send it.",
@@ -90,18 +90,18 @@
   },
   "workflow": {
     "eyebrow": "GET SET, THEN GET SOLVING",
-    "title": "A familiar editor.\nA round ready to go.",
+    "title": "Three steps to your next solve",
     "steps": [
       {
-        "title": "Bring a problem—or the whole round.",
+        "title": "Import a problem",
         "body": "Import a Codeforces contest, pick a single problem, or create a local exercise. Each collection keeps its own list, newest first."
       },
       {
-        "title": "Work the way you already do.",
+        "title": "Write your solution",
         "body": "Read the statement beside your native VS Code editor. New solutions use your chosen language and template; optional AI translation is there when you need it."
       },
       {
-        "title": "Put your solution to the test.",
+        "title": "Test and submit",
         "body": "Run samples, try edge cases, and inspect the output. When you are ready, confirm a one-click submission or copy your code to Codeforces."
       }
     ],
@@ -119,7 +119,7 @@
     "languageSupport": "Multiple programming languages"
   },
   "faq": {
-    "title": "Before you jump in.",
+    "title": "A few useful answers",
     "items": [
       {
         "q": "Is this a standalone editor?",
@@ -140,7 +140,7 @@
     ]
   },
   "cta": {
-    "title": "Give your next problem\na familiar home.",
+    "title": "Your next problem. Your VS Code.",
     "body": "Set your language, bring a problem, and try a few cases.",
     "button": "See installation options",
     "eyebrow": "READY FOR ANOTHER PROBLEM?"

@@ -9,20 +9,13 @@ import {
   ArrowDown,
   ArrowRight,
   ArrowUpRight,
-  Braces,
   Check,
   CheckCheck,
   Download,
   Languages,
-  Send,
-  Trophy,
-  Database,
   FolderOpen,
-  Layers3,
   Monitor,
   ShieldCheck,
-  Terminal,
-  Zap,
 } from "lucide-react";
 import { getMessages } from "@/lib/messages";
 import { extensionRepo, type Locale } from "@/lib/site";
@@ -31,16 +24,7 @@ import { buttonClass } from "./ui/button";
 
 export function Home({ locale }: { locale: Locale }) {
   const m = getMessages(locale);
-  const icons = [
-    FolderOpen,
-    Braces,
-    CheckCheck,
-    Zap,
-    Languages,
-    Send,
-    Trophy,
-    Database,
-  ];
+  const icons = [FolderOpen, CheckCheck, Languages];
   return (
     <>
       <section className="hero-stage">
@@ -55,7 +39,7 @@ export function Home({ locale }: { locale: Locale }) {
               <br />
               <span>{m.hero.line2}</span>
             </h1>
-            <p>{m.hero.description}</p>
+
             <div className="hero-actions">
               <Link className={buttonClass()} href={`/${locale}/download`}>
                 {m.hero.primary}
@@ -71,48 +55,21 @@ export function Home({ locale }: { locale: Locale }) {
               {m.hero.note}
             </div>
           </div>
-          <div className="product-heading">
-            <span>Codeforces Workbench</span>
-            <span>C++ / Python / Java / Kotlin</span>
-          </div>
           <EditorPreview />
-          <div className="hero-scroll">
-            <span>{m.hero.scroll}</span>
-            <ArrowDown size={14} />
-          </div>
         </div>
       </section>
-      <div className="capability-strip">
-        <div className="shell">
-          <strong>{m.strip.one}</strong>
-          <span>
-            <Braces size={17} />
-            {m.strip.two}
-          </span>
-          <span>
-            <Layers3 size={17} />
-            {m.strip.three}
-          </span>
-          <span>
-            <ShieldCheck size={17} />
-            {m.strip.four}
-          </span>
-        </div>
-      </div>
       <section className="section shell" id="features">
         <div className="section-heading">
           <div>
-            <div className="eyebrow">{m.features.eyebrow}</div>
             <h2>{m.features.title}</h2>
           </div>
-          <p>{m.features.description}</p>
         </div>
         <div className="feature-grid">
-          {m.features.items.map((item, i) => {
+          {m.features.items.filter((_, i) => [0, 2, 4].includes(i)).map((item, i) => {
             const Icon = icons[i];
             return (
               <article key={item.title}>
-                <span className="feature-number">0{i + 1}</span>
+                
                 <Icon className="feature-icon" size={28} strokeWidth={1.5} />
                 <h3>{item.title}</h3>
                 <p>{item.body}</p>
@@ -124,7 +81,7 @@ export function Home({ locale }: { locale: Locale }) {
       <section className="workflow-section" id="workflow">
         <div className="shell workflow-grid">
           <div className="workflow-intro">
-            <div className="eyebrow">{m.workflow.eyebrow}</div>
+            
             <h2>{m.workflow.title}</h2>
             <Link className="text-link" href={`/${locale}/docs`}>
               {m.workflow.cta}
@@ -137,7 +94,7 @@ export function Home({ locale }: { locale: Locale }) {
                 <span className="step-index">0{i + 1}</span>
                 <div>
                   <h3>{step.title}</h3>
-                  <p>{step.body}</p>
+                  
                 </div>
               </article>
             ))}
@@ -146,30 +103,6 @@ export function Home({ locale }: { locale: Locale }) {
               {m.workflow.notice}
             </p>
           </div>
-        </div>
-      </section>
-      <section className="section shell principles">
-        <div className="principles-main">
-          <div className="eyebrow">{m.principles.eyebrow}</div>
-          <h2>{m.principles.title}</h2>
-          <p>{m.principles.description}</p>
-          <div className="editor-tags">
-            <span>VS Code</span>
-            <span>{m.principles.languageSupport}</span>
-            <span>Codeforces</span>
-          </div>
-        </div>
-        <div className="principles-details">
-          <article>
-            <ShieldCheck size={24} />
-            <h3>{m.principles.local}</h3>
-            <p>{m.principles.localBody}</p>
-          </article>
-          <article>
-            <Terminal size={24} />
-            <h3>{m.principles.honest}</h3>
-            <p>{m.principles.honestBody}</p>
-          </article>
         </div>
       </section>
       <section className="section shell faq">
@@ -188,9 +121,9 @@ export function Home({ locale }: { locale: Locale }) {
       </section>
       <section className="shell">
         <div className="final-cta">
-          <div className="eyebrow">{m.cta.eyebrow}</div>
+          
           <h2>{m.cta.title}</h2>
-          <p>{m.cta.body}</p>
+          
           <Link className={buttonClass("light")} href={`/${locale}/download`}>
             {m.cta.button}
             <ArrowUpRight size={17} />
