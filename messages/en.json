@@ -6,7 +6,6 @@
   "nav": {
     "features": "Features",
     "workflow": "How it works",
-    "docs": "Docs",
     "download": "Get started",
     "language": "Language",
     "menu": "Open navigation",
@@ -105,8 +104,7 @@
         "body": "Run samples, try edge cases, and inspect the output. When you are ready, confirm a one-click submission or copy your code to Codeforces."
       }
     ],
-    "notice": "Codeforces login and direct submission are experimental. Site verification may block them; local practice and copy-and-open submission remain available.",
-    "cta": "Open the quick start"
+    "notice": "Codeforces login and direct submission are experimental. Site verification may block them; local practice and copy-and-open submission remain available."
   },
   "principles": {
     "eyebrow": "MAKE YOURSELF AT HOME",
@@ -150,7 +148,6 @@
     "product": "Product",
     "resources": "Resources",
     "download": "Installation",
-    "docs": "Documentation",
     "changelog": "Changelog",
     "privacy": "Privacy & licensing",
     "github": "GitHub",
@@ -180,53 +177,10 @@
       "In VS Code, open Extensions: Install from VSIX… and choose the matching package.",
       "Open a trusted folder, check your tools, set a default language and import a contest or problem. Configure optional Codeforces login and AI features in Settings."
     ],
-    "guide": "Read the installation guide",
     "warning": "Local programs run on your computer, not in a security sandbox. Use only code you trust.",
     "marketplace": "Install from Marketplace",
     "release": "Release notes",
     "checksums": "SHA256 checksums"
-  },
-  "docs": {
-    "eyebrow": "START WITH ONE PROBLEM",
-    "title": "Your first run.",
-    "intro": "Install the extension, check your tools, and run your first set of samples.",
-    "sections": [
-      {
-        "title": "01 / Set up your environment",
-        "body": "Install a matching VSIX and open a trusted local folder. In Codeforces Workbench Settings → Environment checks, configure the tools for your preferred language and run the checks. Login is optional for local work."
-      },
-      {
-        "title": "02 / Import a contest or problem",
-        "body": "The sidebar has Contests, Codeforces Problems and Local Practice. Each plus imports or creates an item using your default language. Downloads and bounded retries are automatic; selecting a missing statement starts recovery. Adding a contest does not register you."
-      },
-      {
-        "title": "03 / Read and write",
-        "body": "Contests use one editor tab named after the round. Its left rail switches between overview/rankings and problem statements; the header shows ended/countdown status. Standalone problems omit the multi-problem rail. Source files for different languages stay separate."
-      },
-      {
-        "title": "04 / Run your cases",
-        "body": "Use sample tabs or add a custom case with +. Run all saves the selected solution before testing. Compare expected and actual output; local AC is not an official verdict."
-      },
-      {
-        "title": "05 / Submit with confirmation",
-        "body": "Log in to Codeforces under Environment checks. One-click submit saves the current code, asks for an official compiler and requires confirmation; verdicts appear as VS Code notifications. Without login, copy code and open the official page. The tracking handle is synced and locked while logged in; otherwise it is editable."
-      },
-      {
-        "title": "06 / Make it yours",
-        "body": "Settings has Environment checks, Basic settings, Coding settings and AI assistance tabs. Under Coding, choose the default language, starter templates, tools and local limits. Imports no longer ask for a language; automatic downloads have no per-contest switch."
-      },
-      {
-        "title": "07 / Translate statements",
-        "body": "Under AI assistance, set Base URL, model and API Key and test the live connection. Enable translation and choose its target language. Every {{language}} in the English default prompt is replaced before sending; restoring defaults requires confirmation. AI translation is optional and off by default. Translation switches and target language now save immediately; prompt edits save automatically after a short pause."
-      },
-      {
-        "title": "08 / Configure AI caching",
-        "body": "The shared AI input/output LRU defaults to 100 entries and 50 MB. Either limit evicts least recently used requests. Disabling it preserves entries but skips request cache reads/writes; connection tests always contact the provider."
-      }
-    ],
-    "trouble": "If a statement will not download",
-    "troubleBody": "Retry the problem download later. Site verification may block anonymous requests. Existing solutions, custom cases, and cached statements are preserved. Keep the official website as your fallback.",
-    "reference": "Read the technical documentation"
   },
   "changelog": {
     "eyebrow": "A BETTER FIT, UPDATE BY UPDATE",

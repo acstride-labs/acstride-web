@@ -48,9 +48,6 @@ export function Header({ locale }: { locale: Locale }) {
             <Link onClick={() => setOpen(false)} href={`/${locale}#workflow`}>
               {t("workflow")}
             </Link>
-            <Link onClick={() => setOpen(false)} href={`/${locale}/docs`}>
-              {t("docs")}
-            </Link>
             <a href={organization}>
               GitHub <ArrowUpRight size={13} />
             </a>
@@ -117,7 +114,6 @@ export function Footer({ locale }: { locale: Locale }) {
         </div>
         <div>
           <h3>{t("resources")}</h3>
-          <Link href={`/${locale}/docs`}>{t("docs")}</Link>
           <Link href={`/${locale}/changelog`}>{t("changelog")}</Link>
           <Link href={`/${locale}/privacy`}>{t("privacy")}</Link>
         </div>

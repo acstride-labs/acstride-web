@@ -83,10 +83,6 @@ export function Home({ locale }: { locale: Locale }) {
           <div className="workflow-intro">
             
             <h2>{m.workflow.title}</h2>
-            <Link className="text-link" href={`/${locale}/docs`}>
-              {m.workflow.cta}
-              <ArrowUpRight size={16} />
-            </Link>
           </div>
           <div className="steps">
             {m.workflow.steps.map((step, i) => (
@@ -189,10 +185,6 @@ export function DownloadPage({ locale }: { locale: Locale }) {
               <li key={step}>{step}</li>
             ))}
           </ol>
-          <Link className="text-link" href={`/${locale}/docs`}>
-            {t.guide}
-            <ArrowRight size={16} />
-          </Link>
           <div className="platforms">
             <h3>{t.platforms}</h3>
             {t.platformNames.map((name, index) => (
@@ -209,39 +201,6 @@ export function DownloadPage({ locale }: { locale: Locale }) {
         <ShieldCheck size={19} />
         {t.warning}
       </aside>
-    </div>
-  );
-}
-export function DocsPage({ locale }: { locale: Locale }) {
-  const t = getMessages(locale).docs;
-  return (
-    <div className="shell inner-page">
-      <PageHero {...t} />
-      <div className="docs-layout">
-        <aside className="doc-nav">
-          {t.sections.map((s, i) => (
-            <a key={s.title} href={`#step-${i}`}>
-              {s.title}
-            </a>
-          ))}
-          <a href={`${extensionRepo}#readme`}>
-            {t.reference}
-            <ArrowUpRight size={13} />
-          </a>
-        </aside>
-        <div className="doc-content">
-          {t.sections.map((s, i) => (
-            <section id={`step-${i}`} key={s.title}>
-              <h2>{s.title}</h2>
-              <p>{s.body}</p>
-            </section>
-          ))}
-          <aside className="doc-trouble">
-            <h3>{t.trouble}</h3>
-            <p>{t.troubleBody}</p>
-          </aside>
-        </div>
-      </div>
     </div>
   );
 }

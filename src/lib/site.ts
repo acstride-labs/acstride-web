@@ -1,6 +1,6 @@
 export const locales = ["en", "zh-CN", "ru", "ja"] as const;
 export type Locale = (typeof locales)[number];
-export const pages = ["", "download", "docs", "changelog", "privacy"] as const;
+export const pages = ["", "download", "changelog", "privacy"] as const;
 export const siteUrl = "https://acstride.com";
 export const extensionRepo =
   "https://github.com/acstride-labs/codeforces-workbench";

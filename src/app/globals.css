@@ -757,54 +757,21 @@ h3 {
   flex-shrink: 0;
   margin-top: 3px;
 }
-.docs-layout {
-  display: grid;
-  grid-template-columns: 240px 1fr;
-  gap: 70px;
-  align-items: start;
-}
-.doc-nav {
-  position: sticky;
-  top: 110px;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-  font-size: 13px;
-  line-height: 1.7;
-  color: var(--muted);
-}
-.doc-nav a {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-.doc-content > section {
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 28px;
-  margin-bottom: 32px;
-  scroll-margin-top: 110px;
-}
-.doc-content h2,
+
+
+
+
 .legal-content h2 {
   font-size: 25px;
   margin-bottom: 18px;
 }
-.doc-content p,
 .legal-content p {
   font-size: 15px;
   line-height: 1.95;
 }
-.doc-trouble {
-  background: #f1f6f4;
-  border-left: 3px solid var(--green);
-  padding: 25px;
-}
-.doc-trouble h3 {
-  font-size: 18px;
-}
-.doc-trouble p {
-  margin: 0;
-}
+
+
+
 .release-card {
   display: grid;
   grid-template-columns: 200px 1fr;
@@ -895,10 +862,7 @@ h3 {
   .statement-pane {
     padding-inline: 16px;
   }
-  .docs-layout {
-    grid-template-columns: 200px 1fr;
-    gap: 40px;
-  }
+
 }
 @media (max-width: 760px) {
   .shell {
@@ -1024,7 +988,6 @@ h3 {
   .principles,
   .faq,
   .download-layout,
-  .docs-layout,
   .release-card {
     grid-template-columns: 1fr;
     gap: 36px;
@@ -1068,11 +1031,7 @@ h3 {
   .install-card {
     padding: 26px;
   }
-  .doc-nav {
-    position: static;
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 25px;
-  }
+
   .release-card > aside {
     flex-direction: row;
     flex-wrap: wrap;
