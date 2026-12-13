@@ -1,10 +1,10 @@
 .editor-window {
-  background: #19201e;
-  color: #c9d6cf;
-  border: 1px solid #3c4a40;
+  background: #ffffff;
+  color: #263b35;
+  border: 1px solid #d4e2dc;
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 22px 50px -28px #16372280;
+  box-shadow: 0 22px 50px -28px #16372218;
   font-size: 11px;
 }
 .window-bar {
@@ -13,9 +13,9 @@
   align-items: center;
   justify-content: space-between;
   padding: 0 18px;
-  border-bottom: 1px solid #354039;
-  background: #252e28;
-  color: #aab6ad;
+  border-bottom: 1px solid #dce6e1;
+  background: #f1f6f3;
+  color: #53675e;
   font-size: 10px;
 }
 .traffic {
@@ -52,36 +52,36 @@
   min-height: 410px;
 }
 .problem-rail {
-  border-right: 1px solid #333f36;
+  border-right: 1px solid #dce6e1;
   display: flex;
   align-items: center;
   flex-direction: column;
   padding-top: 19px;
   gap: 10px;
-  background: #222c25;
+  background: #f2f7f4;
 }
 .problem-rail button {
   height: 28px;
   width: 28px;
-  border: 1px solid #3c4a3d;
+  border: 1px solid #cddbd3;
   background: transparent;
-  color: #95a58f;
+  color: #556c60;
   border-radius: 4px;
   font-family: var(--mono);
   position: relative;
   font-size: 11px;
 }
 .problem-rail button[aria-selected="true"] {
-  background: #d9e8b3;
-  color: #254329;
-  border-color: #d9e8b3;
+  background: #d6efe3;
+  color: #185d43;
+  border-color: #d6efe3;
 }
 .problem-rail button i {
   position: absolute;
   right: -3px;
   bottom: -3px;
   background: #65a373;
-  border: 2px solid #222c25;
+  border: 2px solid #f2f7f4;
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -89,46 +89,46 @@
 .rail-line {
   height: 1px;
   width: 22px;
-  background: #3c473c;
+  background: #d1ddd6;
   margin: 5px;
 }
 .problem-rail > svg {
-  color: #6d806f;
+  color: #5a7465;
 }
 .statement-pane {
   padding: 0 25px 25px;
-  border-right: 1px solid #354039;
+  border-right: 1px solid #dce6e1;
   overflow: hidden;
 }
 .pane-title {
   display: flex;
   gap: 6px;
   align-items: center;
-  border-bottom: 1px solid #354039;
+  border-bottom: 1px solid #dce6e1;
   height: 37px;
-  color: #a1b0a5;
+  color: #526b5e;
   font-size: 10px;
 }
 .statement-pane h3 {
   margin-top: 22px;
   font-size: 18px;
-  color: #e7ede7;
+  color: #213d2f;
   letter-spacing: -0.02em;
 }
 .statement-pane h3 span {
-  color: #b7c992;
+  color: #257254;
 }
 .problem-meta {
   font-family: var(--mono);
   font-size: 9px;
-  color: #95a58e;
+  color: #607769;
 }
 .problem-meta span {
   padding: 0 8px;
 }
 .statement-pane p {
   font-size: 11px;
-  color: #a5b2a9;
+  color: #4e6559;
   line-height: 1.9;
   margin-top: 16px;
   max-width: 310px;
@@ -149,33 +149,33 @@
   margin-bottom: 4px;
 }
 .tile-grid i {
-  border: 1px solid #a4b788;
-  background: #6b8050;
+  border: 1px solid #73a68e;
+  background: #a7d2bd;
 }
 .tile-grid .muted-tile {
-  border-color: #4a5d42;
-  background: #334331;
+  border-color: #bfd8ca;
+  background: #e7f1ec;
 }
 .formula {
   font-family: var(--mono);
   font-size: 20px;
-  color: #c8dca5;
+  color: #176a49;
 }
 .sample-title {
   font-size: 9px;
-  color: #9cafa0;
+  color: #5b7464;
   margin-top: 11px;
   margin-bottom: 5px;
 }
 .statement-pane pre {
   font-size: 10px;
-  background: #242e27;
-  border: 1px solid #354039;
+  background: #f5f8f6;
+  border: 1px solid #dce6e1;
   border-radius: 4px;
   padding: 8px 12px;
   margin: 0;
   font-family: var(--mono);
-  color: #d2dfce;
+  color: #294735;
 }
 .solution-pane {
   min-width: 0;
@@ -187,10 +187,10 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  border-bottom: 1px solid #354039;
+  border-bottom: 1px solid #dce6e1;
   padding: 0 16px;
   font-size: 9px;
-  color: #c4cfbf;
+  color: #466250;
 }
 .code-bar > span {
   display: flex;
@@ -206,12 +206,12 @@
   appearance: none;
   background: transparent;
   border: 0;
-  color: #c4cfbf;
+  color: #466250;
   font-size: 9px;
   padding: 5px;
 }
 .code-bar option {
-  background: #222c25;
+  background: #f2f7f4;
 }
 .code-lines {
   font-family: var(--mono);
@@ -221,7 +221,7 @@
   margin: 0;
   min-height: 246px;
   overflow: auto;
-  color: #d3dcd0;
+  color: #263f32;
   flex: 1;
 }
 .code-lines > div {
@@ -233,22 +233,22 @@
   text-align: right;
   width: 37px;
   flex: 0 0 37px;
-  color: #637368;
+  color: #819389;
   margin-right: 20px;
   user-select: none;
 }
 .syntax-keyword {
-  color: #a1c5a5;
+  color: #7852a3;
 }
 .syntax-string {
-  color: #d8c58c;
+  color: #9c541f;
 }
 .syntax-number {
-  color: #c8aa86;
+  color: #166b85;
 }
 .tests-preview {
-  border-top: 1px solid #354039;
-  background: #1c2520;
+  border-top: 1px solid #dce6e1;
+  background: #f7faf8;
   padding: 0 16px 10px;
 }
 .test-top {
@@ -267,8 +267,8 @@
   display: flex;
   align-items: center;
   gap: 5px;
-  background: #c9dda0;
-  color: #243c23;
+  background: #d5eddf;
+  color: #1d5a3b;
   font-size: 9px;
   border-radius: 3px;
   padding: 4px 8px;
@@ -283,13 +283,13 @@
   gap: 5px;
   font-size: 8px;
   padding: 4px 8px;
-  background: #2e3930;
+  background: #e7eeea;
   border-radius: 3px;
-  color: #bbc8b6;
+  color: #4f6758;
 }
 .test-tab.passed {
-  color: #a9d798;
-  background: #354d31;
+  color: #236a45;
+  background: #d9efdf;
 }
 .neutral-dot {
   background: #84907f;
@@ -304,12 +304,12 @@
   margin-top: 8px;
 }
 .test-values > div > span {
-  color: #829583;
+  color: #5c7262;
   font-size: 8px;
 }
 .test-values pre {
   padding: 6px 8px;
-  border: 1px solid #3b493c;
+  border: 1px solid #d2dfd6;
   border-radius: 3px;
   font-family: var(--mono);
   font-size: 9px;
@@ -317,11 +317,11 @@
   min-height: 26px;
 }
 .success-text {
-  color: #b9d891;
+  color: #267347;
 }
 .demo-state {
   font-size: 7px;
-  color: #849b85;
+  color: #587161;
   min-height: 11px;
   display: flex;
   gap: 4px;
@@ -329,7 +329,7 @@
   flex-wrap: wrap;
 }
 .demo-state > span {
-  color: #768e78;
+  color: #5d7263;
 }
 .editor-status {
   height: 22px;
@@ -337,8 +337,8 @@
   justify-content: space-between;
   align-items: center;
   padding: 0 15px;
-  background: #314e35;
-  color: #c7d9bb;
+  background: #e4f1e9;
+  color: #3c6250;
   font-family: var(--mono);
   font-size: 8px;
 }
