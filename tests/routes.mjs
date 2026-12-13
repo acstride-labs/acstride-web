@@ -7,7 +7,7 @@ assert.ok(
   "Only test a local server",
 );
 for (const locale of ["en", "zh-CN", "ru", "ja"]) {
-  for (const page of ["", "/download", "/docs", "/changelog", "/privacy"]) {
+  for (const page of ["", "/download", "/changelog", "/privacy"]) {
     const path = `/${locale}${page}`;
     const response = await fetch(origin + path);
     assert.equal(response.status, 200, path);
@@ -33,4 +33,10 @@ for (const path of ["/de", "/en/no-such-page"])
   assert.equal((await fetch(origin + path)).status, 404, path);
 for (const path of ["/sitemap.xml", "/robots.txt", "/icon.svg", "/og.png"])
   assert.equal((await fetch(origin + path)).status, 200, path);
-console.log("20 localized routes, redirects, 404s and public assets passed.");
+console.log("16 localized routes, redirects, 404s and public assets passed.");
+
+for (const locale of ["en", "zh-CN", "ru", "ja"]) {
+  assert.equal((await fetch(`${origin}/${locale}/docs`)).status, 404);
+}
+const sitemap = await (await fetch(origin + "/sitemap.xml")).text();
+assert.ok(!sitemap.includes("/docs"), "Removed documentation must not be indexed");

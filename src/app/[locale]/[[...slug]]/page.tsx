@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import {
   Home,
   DownloadPage,
-  DocsPage,
   ChangelogPage,
   PrivacyPage,
 } from "@/components/pages";
@@ -22,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!(pages as readonly string[]).includes(path)) notFound();
   const m = getMessages(locale);
   const title = path
-    ? m[path as "download" | "docs" | "changelog" | "privacy"].title.replace(
+    ? m[path as "download" | "changelog" | "privacy"].title.replace(
         /\n/g,
         " ",
       )
@@ -46,8 +45,6 @@ export default async function Page({ params }: Props) {
       return <Home locale={locale} />;
     case "download":
       return <DownloadPage locale={locale} />;
-    case "docs":
-      return <DocsPage locale={locale} />;
     case "changelog":
       return <ChangelogPage locale={locale} />;
     case "privacy":

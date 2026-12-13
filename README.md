@@ -20,7 +20,6 @@ The root entry selects a supported browser language, with English fallback. Loca
 
 - `/<locale>` — homepage and clearly labelled interactive layout illustration
 - `/<locale>/download` — early-preview installation information
-- `/<locale>/docs` — quick start
 - `/<locale>/changelog` — extension changes
 - `/<locale>/privacy` — privacy and licensing information
 

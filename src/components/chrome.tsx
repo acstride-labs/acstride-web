@@ -6,7 +6,6 @@ import { useTranslations } from "next-intl";
 import { ArrowUpRight, Globe2, Menu, X } from "lucide-react";
 import { useState } from "react";
 import { locales, localeNames, organization, type Locale } from "@/lib/site";
-import { buttonClass } from "./ui/button";
 
 export function Brand() {
   return (
@@ -42,17 +41,16 @@ export function Header({ locale }: { locale: Locale }) {
             aria-label="Main"
             className={open ? "navigation is-open" : "navigation"}
           >
-            <Link onClick={() => setOpen(false)} href={`/${locale}#features`}>
-              {t("features")}
+            <Link onClick={() => setOpen(false)} href={`/${locale}`}
+              aria-current={!suffix ? "page" : undefined}>
+              {t("home")}
             </Link>
-            <Link onClick={() => setOpen(false)} href={`/${locale}#workflow`}>
-              {t("workflow")}
-            </Link>
-            <Link onClick={() => setOpen(false)} href={`/${locale}/docs`}>
-              {t("docs")}
+            <Link onClick={() => setOpen(false)} href={`/${locale}/download`}
+              aria-current={suffix === "download" ? "page" : undefined}>
+              {t("downloads")}
             </Link>
             <a href={organization}>
-              GitHub <ArrowUpRight size={13} />
+              {t("github")} <ArrowUpRight size={13} />
             </a>
           </nav>
           <div className="header-actions">
@@ -75,13 +73,6 @@ export function Header({ locale }: { locale: Locale }) {
                 ))}
               </select>
             </label>
-            <Link
-              className={buttonClass("default", "header-cta")}
-              href={`/${locale}/download`}
-            >
-              {t("download")}
-              <ArrowUpRight size={15} />
-            </Link>
             <button
               className="menu-button"
               aria-label={t("menu")}
@@ -117,7 +108,6 @@ export function Footer({ locale }: { locale: Locale }) {
         </div>
         <div>
           <h3>{t("resources")}</h3>
-          <Link href={`/${locale}/docs`}>{t("docs")}</Link>
           <Link href={`/${locale}/changelog`}>{t("changelog")}</Link>
           <Link href={`/${locale}/privacy`}>{t("privacy")}</Link>
         </div>

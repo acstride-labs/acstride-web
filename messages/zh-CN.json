@@ -4,22 +4,21 @@
     "description": "为 Codeforces 比赛与练习而做的 VS Code 扩展。支持多种编程语言，导入比赛或单题后即可编写解答、运行测试，还可配置 AI 题面翻译。"
   },
   "nav": {
-    "features": "功能",
-    "workflow": "使用流程",
-    "docs": "文档",
-    "download": "开始使用",
     "language": "选择语言",
     "menu": "打开导航",
-    "skip": "跳到正文"
+    "skip": "跳到正文",
+    "downloads": "下载",
+    "home": "首页",
+    "github": "打开 GitHub"
   },
   "hero": {
     "badge": "Codeforces Workbench · AC-Stride 出品",
     "line1": "题面、代码、测试",
     "line2": "都在 VS Code",
     "description": "导入比赛或单题，读题、写代码、跑样例，在熟悉的编辑器里完成。需要翻译题面、查看排名，或把代码提交到 Codeforces，也都有入口。",
-    "primary": "开始使用 Codeforces Workbench",
-    "secondary": "先看一场比赛怎么做",
-    "note": "支持多种编程语言 · 桌面版 VS Code · 预览版",
+    "primary": "下载插件",
+    "secondary": "看看怎么用",
+    "note": "免费 · 多语言 · 0.1.0 Alpha",
     "scroll": "从读懂题目，到验证解法"
   },
   "demo": {
@@ -51,28 +50,28 @@
   },
   "features": {
     "eyebrow": "为比赛中的每一步准备",
-    "title": "题目在眼前，工具在手边。",
+    "title": "解题需要的，刚好都在",
     "description": "从切换题目到检查输出，把做题时用得上的功能放在一起。",
     "items": [
       {
-        "title": "整场比赛，一页切换",
-        "body": "比赛有各自的目录，题面集中在同一个标签页。先看 A，还是先试 B，你来决定，写过的代码都在。"
+        "title": "导入即开写",
+        "body": "比赛、单题，自动准备题面和样例。"
       },
       {
         "title": "模板顺手，落笔就写",
         "body": "选好常用语言和代码模板，新题直接开写。不同语言的代码各自保存，补全和快捷键仍用熟悉的那一套。"
       },
       {
-        "title": "不只知道错了，还能看出差别",
-        "body": "样例之外，也能加自己的用例。查看标准输出、错误信息和第一个不同的 token，顺着线索排查。"
+        "title": "跑测试，看差异",
+        "body": "样例与自定义用例，结果一眼看清。"
       },
       {
         "title": "比赛先加好，开赛再动笔",
         "body": "提前导入比赛，保持 VS Code 运行。题目公开后自动下载题面与样例，失败时会重试。"
       },
       {
-        "title": "题面读着费劲？换种语言看",
-        "body": "接入自己的 AI 服务，选择九种翻译语言之一。需要时点一下，或下载后自动翻译；原题随时可以切回。"
+        "title": "题面随时翻译",
+        "body": "接入自己的 AI，原文译文随时切换。"
       },
       {
         "title": "确认一下，再提交",
@@ -90,23 +89,22 @@
   },
   "workflow": {
     "eyebrow": "一场比赛，照常发挥",
-    "title": "读题，写题，验题。\n按自己的节奏来。",
+    "title": "三步，开始解题",
     "steps": [
       {
-        "title": "先把题目加进来",
+        "title": "导入题目",
         "body": "导入整场比赛、单道 Codeforces 题目，或创建本地练习。三个列表分别管理，最新导入的排在最前面。"
       },
       {
-        "title": "在熟悉的环境里写解法",
+        "title": "编写解法",
         "body": "左侧切换题面，右侧继续写代码。新题沿用默认语言和模板；有需要，也可以用自己配置的模型翻译题面。"
       },
       {
-        "title": "跑一遍，再查一遍",
+        "title": "测试与提交",
         "body": "运行样例和自定义用例，检查输出。准备好后，可以确认一键提交，也可以复制到官网提交。"
       }
     ],
-    "notice": "Codeforces 登录与一键提交仍是实验功能，可能遇到网页验证。未登录也可以做题、测试，并复制代码到官网提交。",
-    "cta": "查看完整上手指南"
+    "notice": "Codeforces 登录与一键提交仍是实验功能，可能遇到网页验证。未登录也可以做题、测试，并复制代码到官网提交。"
   },
   "principles": {
     "eyebrow": "习惯不必重来",
@@ -119,7 +117,7 @@
     "languageSupport": "支持多种编程语言"
   },
   "faq": {
-    "title": "开始之前，你可能想问。",
+    "title": "你可能想问",
     "items": [
       {
         "q": "这是一个独立编辑器吗？",
@@ -127,7 +125,7 @@
       },
       {
         "q": "需要额外安装编译器或运行环境吗？",
-        "a": "只需为你使用的编程语言准备相应的编译器或运行环境。平台专用 VSIX 已内置 Codeforces 工具，无需单独下载 CF Tool 或题目下载器。"
+        "a": "只需准备所用语言的编译器或运行环境。Codeforces 工具已内置于 VS Code 插件，无需额外安装。"
       },
       {
         "q": "能直接提交到 Codeforces 吗？",
@@ -140,7 +138,7 @@
     ]
   },
   "cta": {
-    "title": "下一道题，\n就在 VS Code 里开始。",
+    "title": "下一题，在 VS Code 里见",
     "body": "设好语言和模板，找道题试试看。",
     "button": "查看安装方法",
     "eyebrow": "下一道题，准备好了吗？"
@@ -150,7 +148,6 @@
     "product": "产品",
     "resources": "资源",
     "download": "安装指南",
-    "docs": "使用文档",
     "changelog": "更新日志",
     "privacy": "隐私与许可",
     "github": "GitHub",
@@ -158,75 +155,22 @@
     "copyright": "© 2026 AC-Stride"
   },
   "download": {
-    "eyebrow": "先装好，再开题",
-    "title": "把竞赛工作台，\n放进你的 VS Code。",
-    "intro": "Codeforces Workbench 0.1.0 Alpha 已于北京时间 2026 年 10 月 25 日发布。可从扩展商店安装，也可直接下载对应平台的 VSIX，无需自行构建。",
+    "title": "下载 Codeforces Workbench",
+    "intro": "安装到 VS Code，开始下一道题。",
     "status": "0.1.0 · ALPHA",
-    "source": "前往源码仓库",
-    "sourceNote": "源码公开不等于开放授权，插件尚未确定开源协议。",
-    "requirements": "开始前准备好",
-    "requirementsBody": "桌面版 VS Code、一个可信的本地目录，以及所用编程语言对应的编译器或运行环境。Codeforces 工具已随插件打包，开箱即用。",
-    "platforms": "下载 VSIX 安装包",
-    "platformNote": "请选择与系统及 CPU 对应的安装包。Linux 需要 glibc（基于 Ubuntu 22.04+）；暂不支持 Linux ARM、Windows ARM 和 Alpine/musl。",
+    "requirementsBody": "需要桌面版 VS Code 及所用语言的编译器或运行环境。",
+    "platforms": "下载 VS Code 插件",
+    "platformNote": "Linux 需要 glibc（Ubuntu 22.04+），暂不支持 ARM 或 Alpine。",
     "platformNames": [
       "Windows · x64",
       "Linux · x64 (glibc)",
       "macOS · Intel (x64)",
       "macOS · Apple Silicon (arm64)"
     ],
-    "install": "安装 VSIX 扩展包",
-    "steps": [
-      "下载下方对应平台的 0.1.0 Alpha VSIX，或在扩展商店安装 AC-Stride 发布的 Codeforces Workbench。如有预发行版选项，请选择预发行版。",
-      "在 VS Code 中运行“扩展：从 VSIX 安装…”，选择安装包。",
-      "打开可信目录，检测编程环境、设置默认语言，然后导入比赛或题目；可在设置中配置 Codeforces 登录和 AI 功能。"
-    ],
-    "guide": "查看安装步骤",
-    "warning": "本地测试会在你的电脑上执行程序，并非安全沙箱。请只运行可信代码。",
     "marketplace": "从扩展商店安装",
     "release": "版本说明",
-    "checksums": "SHA256 校验文件"
-  },
-  "docs": {
-    "eyebrow": "从第一道题开始",
-    "title": "上手指南",
-    "intro": "装好扩展、检查环境，跑通你的第一组样例。",
-    "sections": [
-      {
-        "title": "01 / 检测编程环境",
-        "body": "安装对应平台的 VSIX 并打开可信目录。在 Codeforces Workbench 设置的“环境检测”中配置所用语言的工具并检测；本地做题无需登录。"
-      },
-      {
-        "title": "02 / 导入比赛或题目",
-        "body": "侧栏分为比赛、Codeforces 题目、本地练习；各自用加号导入或创建，并使用默认语言。题面自动下载和多次重试，选择缺失题面会触发下载；导入比赛不等于官网报名。"
-      },
-      {
-        "title": "03 / 读题和写代码",
-        "body": "比赛信息和题面共用以比赛名命名的标签页；左侧切换比赛概览和各题，顶部显示结束状态或倒计时。单题不显示多题导航，不同编程语言的代码分别保留。"
-      },
-      {
-        "title": "04 / 运行测试",
-        "body": "切换样例 Tab，或用加号添加自定义用例。“运行全部”会先保存当前语言的代码。检查预期输出和实际输出，本地通过不等于官方 AC。"
-      },
-      {
-        "title": "05 / 确认后提交",
-        "body": "在“环境检测”登录 Codeforces。一键提交会保存代码、选择官网编译器并二次确认，判题结果通过 VS Code 通知展示；未登录可复制并跳转官网。登录后 Handle 自动同步并锁定，未登录可手动填写。"
-      },
-      {
-        "title": "06 / 调成自己顺手的样子",
-        "body": "设置分为环境检测、基础设置、编码设置、AI 辅助四个 tab。编码设置可配置默认语言、模板、工具和本地时限；导入时不再逐次选语言，比赛自动下载不设开关。"
-      },
-      {
-        "title": "07 / AI 题面翻译",
-        "body": "在 AI 辅助配置 Base URL、模型、API Key 并检测连接。开启翻译并选择目标语言；英文默认 Prompt 中的 {{language}} 会在发送前替换为目标语言英文名，恢复默认需二次确认。AI 翻译默认关闭。 翻译开关和目标语言修改后立即保存，Prompt 停止输入片刻后自动保存。"
-      },
-      {
-        "title": "08 / 配置 AI 缓存",
-        "body": "通用 AI input/output LRU 默认 100 条、50 MB，达到任一上限会淘汰最久未使用的请求。关闭后保留已有条目，但后续请求跳过缓存读写；检测连接始终实时请求服务商。"
-      }
-    ],
-    "trouble": "题面没下载下来怎么办？",
-    "troubleBody": "稍后重试。站点验证可能拦截匿名请求，已有解答、自定义用例和缓存题面不会被删除。比赛时请保留官网作为备用。",
-    "reference": "查看完整技术文档"
+    "checksums": "SHA256 校验文件",
+    "installHint": "下载后，将插件文件拖入 VS Code 的扩展面板即可安装。"
   },
   "changelog": {
     "eyebrow": "每次更新，顺手一点",

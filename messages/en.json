@@ -4,22 +4,21 @@
     "description": "Bring Codeforces rounds, solutions in multiple programming languages, and local tests into VS Code. Read, code, check your work, and submit from a familiar workspace."
   },
   "nav": {
-    "features": "Features",
-    "workflow": "How it works",
-    "docs": "Docs",
-    "download": "Get started",
     "language": "Language",
     "menu": "Open navigation",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "downloads": "Download",
+    "home": "Home",
+    "github": "Open GitHub"
   },
   "hero": {
     "badge": "Codeforces Workbench · by AC-Stride",
     "line1": "Stay in the zone.",
     "line2": "Solve the next one.",
     "description": "Bring the round into VS Code. Keep statements, solutions, and test cases together, with the tools you already know.",
-    "primary": "Get Codeforces Workbench",
-    "secondary": "See the workflow",
-    "note": "Multiple languages · Desktop VS Code · Preview",
+    "primary": "Get the extension",
+    "secondary": "How it works",
+    "note": "Free · Multilingual · 0.1.0 Alpha",
     "scroll": "FROM THE FIRST READ TO THE LAST CHECK"
   },
   "demo": {
@@ -51,28 +50,28 @@
   },
   "features": {
     "eyebrow": "THE ROUND, WITHIN REACH",
-    "title": "Keep your head in the problem.",
+    "title": "Your next solution starts here",
     "description": "A place for the statement, your working solution, and the cases that help you get it right.",
     "items": [
       {
-        "title": "One round. Room for every problem.",
-        "body": "Move between statements in one contest tab. Separate folders keep your work organized, whether you start with A or skip straight to C."
+        "title": "Import. Start coding.",
+        "body": "Contests and problems, with statements and samples ready."
       },
       {
         "title": "Start with your own setup.",
         "body": "Choose your language and starter template. Each language keeps its own source file, with your usual completion, extensions, and shortcuts."
       },
       {
-        "title": "Find the mismatch.",
-        "body": "Run samples and add your own cases. Inspect stdout, stderr, and the first differing token instead of guessing where the output went wrong."
+        "title": "Test. See the difference.",
+        "body": "Run samples and your own cases. Spot mismatches quickly."
       },
       {
         "title": "Add the round before the countdown.",
         "body": "Leave VS Code running and released statements and samples download automatically, with retries if a download fails."
       },
       {
-        "title": "Read it another way.",
-        "body": "Connect your AI provider and translate into one of nine languages. Translate as needed or after import, and switch back to the original statement anytime."
+        "title": "Read in your language.",
+        "body": "Bring your AI provider. Switch back to the original anytime."
       },
       {
         "title": "Check it. Confirm it. Send it.",
@@ -90,23 +89,22 @@
   },
   "workflow": {
     "eyebrow": "GET SET, THEN GET SOLVING",
-    "title": "A familiar editor.\nA round ready to go.",
+    "title": "Three steps to your next solve",
     "steps": [
       {
-        "title": "Bring a problem—or the whole round.",
+        "title": "Import a problem",
         "body": "Import a Codeforces contest, pick a single problem, or create a local exercise. Each collection keeps its own list, newest first."
       },
       {
-        "title": "Work the way you already do.",
+        "title": "Write your solution",
         "body": "Read the statement beside your native VS Code editor. New solutions use your chosen language and template; optional AI translation is there when you need it."
       },
       {
-        "title": "Put your solution to the test.",
+        "title": "Test and submit",
         "body": "Run samples, try edge cases, and inspect the output. When you are ready, confirm a one-click submission or copy your code to Codeforces."
       }
     ],
-    "notice": "Codeforces login and direct submission are experimental. Site verification may block them; local practice and copy-and-open submission remain available.",
-    "cta": "Open the quick start"
+    "notice": "Codeforces login and direct submission are experimental. Site verification may block them; local practice and copy-and-open submission remain available."
   },
   "principles": {
     "eyebrow": "MAKE YOURSELF AT HOME",
@@ -119,7 +117,7 @@
     "languageSupport": "Multiple programming languages"
   },
   "faq": {
-    "title": "Before you jump in.",
+    "title": "A few useful answers",
     "items": [
       {
         "q": "Is this a standalone editor?",
@@ -127,7 +125,7 @@
       },
       {
         "q": "Do I need to install a compiler or runtime?",
-        "a": "Install the compiler or runtime required by your chosen language. Codeforces tools are already bundled in the platform-specific VSIX, so there is no separate CF Tool or downloader to install."
+        "a": "Install the compiler or runtime for your language. Codeforces tools are bundled with the VS Code extension; no additional client is needed."
       },
       {
         "q": "Can it submit directly to Codeforces?",
@@ -140,7 +138,7 @@
     ]
   },
   "cta": {
-    "title": "Give your next problem\na familiar home.",
+    "title": "Your next problem. Your VS Code.",
     "body": "Set your language, bring a problem, and try a few cases.",
     "button": "See installation options",
     "eyebrow": "READY FOR ANOTHER PROBLEM?"
@@ -150,7 +148,6 @@
     "product": "Product",
     "resources": "Resources",
     "download": "Installation",
-    "docs": "Documentation",
     "changelog": "Changelog",
     "privacy": "Privacy & licensing",
     "github": "GitHub",
@@ -158,75 +155,22 @@
     "copyright": "© 2026 AC-Stride"
   },
   "download": {
-    "eyebrow": "MAKE ROOM FOR THE NEXT ROUND",
-    "title": "Your contest workbench,\ninside VS Code.",
-    "intro": "Codeforces Workbench 0.1.0 Alpha was released on October 25, 2026 (UTC+8). Install from the Marketplace or download the VSIX for your platform. No local build is needed.",
+    "title": "Get Codeforces Workbench",
+    "intro": "Add it to VS Code. Start your next problem.",
     "status": "0.1.0 · ALPHA",
-    "source": "Open source repository",
-    "sourceNote": "Source is visible; no open-source license has been selected for the extension.",
-    "requirements": "Before you start",
-    "requirementsBody": "Desktop VS Code, a trusted local folder, and the compiler or runtime for your chosen language. Codeforces tools work out of the box.",
-    "platforms": "Download a VSIX",
-    "platformNote": "Choose your operating system and CPU. Linux requires glibc (Ubuntu 22.04+ baseline); ARM Linux, Windows ARM and Alpine/musl are not supported.",
+    "requirementsBody": "Requires desktop VS Code and the compiler or runtime for your language.",
+    "platforms": "Download the VS Code extension",
+    "platformNote": "Linux requires glibc (Ubuntu 22.04+). ARM and Alpine are not supported.",
     "platformNames": [
       "Windows · x64",
       "Linux · x64 (glibc)",
       "macOS · Intel (x64)",
       "macOS · Apple Silicon (arm64)"
     ],
-    "install": "Install a VSIX package",
-    "steps": [
-      "Download the matching 0.1.0 Alpha VSIX below, or install Codeforces Workbench by AC-Stride from the Marketplace. Choose the pre-release version if offered.",
-      "In VS Code, open Extensions: Install from VSIX… and choose the matching package.",
-      "Open a trusted folder, check your tools, set a default language and import a contest or problem. Configure optional Codeforces login and AI features in Settings."
-    ],
-    "guide": "Read the installation guide",
-    "warning": "Local programs run on your computer, not in a security sandbox. Use only code you trust.",
     "marketplace": "Install from Marketplace",
     "release": "Release notes",
-    "checksums": "SHA256 checksums"
-  },
-  "docs": {
-    "eyebrow": "START WITH ONE PROBLEM",
-    "title": "Your first run.",
-    "intro": "Install the extension, check your tools, and run your first set of samples.",
-    "sections": [
-      {
-        "title": "01 / Set up your environment",
-        "body": "Install a matching VSIX and open a trusted local folder. In Codeforces Workbench Settings → Environment checks, configure the tools for your preferred language and run the checks. Login is optional for local work."
-      },
-      {
-        "title": "02 / Import a contest or problem",
-        "body": "The sidebar has Contests, Codeforces Problems and Local Practice. Each plus imports or creates an item using your default language. Downloads and bounded retries are automatic; selecting a missing statement starts recovery. Adding a contest does not register you."
-      },
-      {
-        "title": "03 / Read and write",
-        "body": "Contests use one editor tab named after the round. Its left rail switches between overview/rankings and problem statements; the header shows ended/countdown status. Standalone problems omit the multi-problem rail. Source files for different languages stay separate."
-      },
-      {
-        "title": "04 / Run your cases",
-        "body": "Use sample tabs or add a custom case with +. Run all saves the selected solution before testing. Compare expected and actual output; local AC is not an official verdict."
-      },
-      {
-        "title": "05 / Submit with confirmation",
-        "body": "Log in to Codeforces under Environment checks. One-click submit saves the current code, asks for an official compiler and requires confirmation; verdicts appear as VS Code notifications. Without login, copy code and open the official page. The tracking handle is synced and locked while logged in; otherwise it is editable."
-      },
-      {
-        "title": "06 / Make it yours",
-        "body": "Settings has Environment checks, Basic settings, Coding settings and AI assistance tabs. Under Coding, choose the default language, starter templates, tools and local limits. Imports no longer ask for a language; automatic downloads have no per-contest switch."
-      },
-      {
-        "title": "07 / Translate statements",
-        "body": "Under AI assistance, set Base URL, model and API Key and test the live connection. Enable translation and choose its target language. Every {{language}} in the English default prompt is replaced before sending; restoring defaults requires confirmation. AI translation is optional and off by default. Translation switches and target language now save immediately; prompt edits save automatically after a short pause."
-      },
-      {
-        "title": "08 / Configure AI caching",
-        "body": "The shared AI input/output LRU defaults to 100 entries and 50 MB. Either limit evicts least recently used requests. Disabling it preserves entries but skips request cache reads/writes; connection tests always contact the provider."
-      }
-    ],
-    "trouble": "If a statement will not download",
-    "troubleBody": "Retry the problem download later. Site verification may block anonymous requests. Existing solutions, custom cases, and cached statements are preserved. Keep the official website as your fallback.",
-    "reference": "Read the technical documentation"
+    "checksums": "SHA256 checksums",
+    "installHint": "After downloading, drag the extension file into the Extensions panel in VS Code to install it."
   },
   "changelog": {
     "eyebrow": "A BETTER FIT, UPDATE BY UPDATE",
