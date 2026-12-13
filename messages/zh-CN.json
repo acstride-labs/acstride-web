@@ -4,13 +4,12 @@
     "description": "为 Codeforces 比赛与练习而做的 VS Code 扩展。支持多种编程语言，导入比赛或单题后即可编写解答、运行测试，还可配置 AI 题面翻译。"
   },
   "nav": {
-    "features": "功能",
-    "workflow": "使用流程",
-    "download": "开始使用",
     "language": "选择语言",
     "menu": "打开导航",
     "skip": "跳到正文",
-    "downloads": "下载"
+    "downloads": "下载",
+    "home": "首页",
+    "github": "打开 GitHub"
   },
   "hero": {
     "badge": "Codeforces Workbench · AC-Stride 出品",

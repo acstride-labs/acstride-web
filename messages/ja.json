@@ -4,13 +4,12 @@
     "description": "Codeforces の問題文、さまざまな言語のコード、テストを VS Code にまとめる拡張機能。コンテストも日々の練習も、使い慣れた環境で進められます。"
   },
   "nav": {
-    "features": "機能",
-    "workflow": "使い方",
-    "download": "はじめる",
     "language": "言語",
     "menu": "メニューを開く",
     "skip": "本文へ移動",
-    "downloads": "ダウンロード"
+    "downloads": "ダウンロード",
+    "home": "ホーム",
+    "github": "GitHub を開く"
   },
   "hero": {
     "badge": "Codeforces Workbench · AC-Stride が開発",

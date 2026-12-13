@@ -4,13 +4,12 @@
     "description": "Bring Codeforces rounds, solutions in multiple programming languages, and local tests into VS Code. Read, code, check your work, and submit from a familiar workspace."
   },
   "nav": {
-    "features": "Features",
-    "workflow": "How it works",
-    "download": "Get started",
     "language": "Language",
     "menu": "Open navigation",
     "skip": "Skip to content",
-    "downloads": "Download"
+    "downloads": "Download",
+    "home": "Home",
+    "github": "Open GitHub"
   },
   "hero": {
     "badge": "Codeforces Workbench · by AC-Stride",

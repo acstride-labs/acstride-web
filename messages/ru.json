@@ -4,13 +4,12 @@
     "description": "Условия Codeforces, решения на разных языках и локальные тесты в одном рабочем пространстве VS Code. Готовьтесь к контестам и разбирайте задачи в своём темпе."
   },
   "nav": {
-    "features": "Возможности",
-    "workflow": "Как это работает",
-    "download": "Начать",
     "language": "Язык",
     "menu": "Открыть меню",
     "skip": "К содержимому",
-    "downloads": "Скачать"
+    "downloads": "Скачать",
+    "home": "Главная",
+    "github": "Открыть GitHub"
   },
   "hero": {
     "badge": "Codeforces Workbench · от AC-Stride",
